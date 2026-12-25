@@ -4,7 +4,9 @@
 
 When does a battery cost less than a gas turbine to cover the same four-hour peak? This model compares annual costs per delivered kW and finds the battery capital cost, charging price and gas price at which the two options break even.
 
-[Python model](battery_vs_gas.py) · [Scenario results](battery_scenarios.csv) · [Run the model](#quick-start)
+[![Open the battery storage vs. gas peaking dashboard. In the R2 daily peak scenario, storage costs 24.2% less.](https://raw.githubusercontent.com/msom3r/msom3r/main/peak-preview.svg)](https://msom3r.github.io/battery-storage-vs-gas-peaking/)
+
+[**Open interactive dashboard ↗**](https://msom3r.github.io/battery-storage-vs-gas-peaking/) · [Python model](battery_vs_gas.py) · [Scenario results](battery_scenarios.csv) · [Run the model](#quick-start)
 
 ## Why charging price matters
 
